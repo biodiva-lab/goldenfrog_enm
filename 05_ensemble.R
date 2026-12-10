@@ -45,7 +45,9 @@ for(cenario in cenarios) {
     
     # Selecting models with AUC >= 0.75
     eva_i <- eva_all %>% 
-      dplyr::filter(species == sp, auc >= auc_limit)
+  dplyr::filter(species == sp,
+                auc >= auc_limit,
+                tolower(trimws(algorithm)) != "maxent")
     
     if(nrow(eva_i) == 0) {
       message("  [-] ", sp, " did not reach minimum AUC. Skipping...")
