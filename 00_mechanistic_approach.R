@@ -286,28 +286,28 @@ ecto_list <- lapply(seq_along(micro_list), function(i) {
   message(paste("Running coordinate", i))
   
   result_acc17_ni <- tryCatch({
-    ectotherm(Ww_g = Ww_g_ni, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc17_ni, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc17_ni, CT_min = CT_min_acc17_ni, T_pref = T_pref_ni, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus, nyears = 1)
+    ectotherm(shape = shape, pct_wet = pct_wet, alpha_sub = alpha_sub, Ww_g = Ww_g_ni, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc17_ni, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc17_ni, CT_min = CT_min_acc17_ni, T_pref = T_pref_ni, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus, nyears = 1)
   }, error = function(e) {
     message(sprintf("Error at coordinate %d (acc17_ni): %s", i, e$message))
     return(NULL)
   })
   
   result_acc25_ni <- tryCatch({
-    ectotherm(Ww_g = Ww_g_ni, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc25_ni, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc25_ni, CT_min = CT_min_acc25_ni, T_pref = T_pref_ni, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
+    ectotherm(shape = shape, pct_wet = pct_wet, alpha_sub = alpha_sub, Ww_g = Ww_g_ni, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc25_ni, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc25_ni, CT_min = CT_min_acc25_ni, T_pref = T_pref_ni, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
   }, error = function(e) {
     message(sprintf("Error at coordinate %d (acc25_ni): %s", i, e$message))
     return(NULL)
   })
   
   result_acc17_i <- tryCatch({
-    ectotherm(Ww_g = Ww_g_i, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc17_i, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc17_i, CT_min = CT_min_acc17_i, T_pref = T_pref_i, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
+    ectotherm(shape = shape, pct_wet = pct_wet, alpha_sub = alpha_sub, Ww_g = Ww_g_i, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc17_i, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc17_i, CT_min = CT_min_acc17_i, T_pref = T_pref_i, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
   }, error = function(e) {
     message(sprintf("Error at coordinate %d (acc17_i): %s", i, e$message))
     return(NULL)
   })
   
   result_acc25_i <- tryCatch({
-    ectotherm(Ww_g = Ww_g_i, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc25_i, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc25_i, CT_min = CT_min_acc25_i, T_pref = T_pref_i, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
+    ectotherm(shape = shape, pct_wet = pct_wet, alpha_sub = alpha_sub, Ww_g = Ww_g_i, alpha_max = alpha_max, alpha_min = alpha_min, M_3 = M_3_acc25_i, T_F_max = T_F_max, T_F_min = T_F_min, T_B_min = T_B_min, T_RB_min = T_RB_min, CT_max = CT_max_acc25_i, CT_min = CT_min_acc25_i, T_pref = T_pref_i, mindepth = mindepth, maxdepth = maxdepth, shade_seek = shade_seek, burrow = burrow, climb = climb, nocturn = nocturn, diurn = diurn, crepus = crepus)
   }, error = function(e) {
     message(sprintf("Error at coordinate %d (acc25_i): %s", i, e$message))
     return(NULL)
